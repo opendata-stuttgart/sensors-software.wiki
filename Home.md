@@ -1,1 +1,1 @@
-Please go to out [meta wiki](/opendata-stuttgart/meta/wiki)
+Please go to our [meta wiki](/opendata-stuttgart/meta/wiki)
